@@ -65,10 +65,6 @@ Rangos de uso de redes: bajo (hasta 3 h), medio (3 a 6 h) y alto (más de 6 h). 
 2. No se observa relación entre las horas de redes sociales y las horas de sueño (correlación -0.009; con la pantalla antes de dormir, 0.010).
 3. El sueño corto aparece en todos los niveles de uso (57.9 %, 62.5 % y 58.6 %) y las diferencias entre grupos son pequeñas y sin patrón.
 
-**Recomendaciones**
-1. Plantear la campaña de hábitos de sueño para todos los estudiantes de 13 a 19 años, y no solo para quienes usan más las redes sociales.
-2. Recoger datos propios del colegio, con fecha y método conocidos, antes de decidir si limitar las redes debe ser el foco.
-
 **Límites:** dataset de Kaggle sin fecha ni método de recolección conocido y posiblemente simulado; no hay identificador, así que no se puede comprobar que cada fila sea una persona distinta. Los resultados muestran asociación, no una causa.
 
 ## Próximos pasos (plan de mejora)
